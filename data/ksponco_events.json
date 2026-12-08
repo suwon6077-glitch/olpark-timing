@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:56+09:00",
+ "updated": "2026-12-08T15:01+09:00",
  "source": "https://www.ksponco.or.kr/olympicpark/eventInfo/eventInfoList?mid=a20301010100",
  "events": {
   "5136": {
@@ -600,7 +600,7 @@
    "tmDetail": "토 18시 / 일 17시",
    "runtime": 120,
    "venueDetail": "티켓링크 라이브 아레나(핸드볼경기장)",
-   "checked": "2026-12-01",
+   "checked": "2026-12-08",
    "sessions": [
     "2026-12-12 18:00",
     "2026-12-13 17:00"
